@@ -1,5 +1,5 @@
 @*
- * Copyright 2023 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,6 +16,7 @@
 
 @import viewtils.PenaltyTypeHelper
 @import utils.SessionKeys
+@import utils.UrBannerUtil
 
 @this(
         layout: Layout,
@@ -30,7 +31,8 @@
     pageTitle = messages("howToAppeal.headingAndTitle"),
     isPageFullWidth = false,
     //    backLinkEnabled = true,
-    optPageMode = Some(pageMode)
+    optPageMode = Some(pageMode),
+    urBanner = Some(UrBannerUtil.getUrBanner())
 ) {
     @pageHeader(Some(messages("howToAppeal.headingAndTitle")))
     <h2 class="govuk-heading-m govuk-!-margin-bottom-2">@messages("howToAppeal.useAppealService")</h2>

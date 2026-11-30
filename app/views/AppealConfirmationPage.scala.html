@@ -1,5 +1,5 @@
 @*
- * Copyright 2023 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,6 +17,7 @@
 @import config.AppConfig
 @import helpers.AppealConfirmationHelper.getPluralOrSingular
 @import models.PenaltyTypeEnum
+@import utils.UrBannerUtil
 
 @this(layout: Layout,
         bullets: components.bullets,
@@ -41,7 +42,8 @@
                         }
                     },
         isPageFullWidth = false,
-        backLinkEnabled = false) {
+        backLinkEnabled = false,
+        urBanner = Some(UrBannerUtil.getUrBanner())) {
 
     <div class="govuk-panel govuk-panel--confirmation">
         <h1 class="govuk-panel__title" id="page-heading">

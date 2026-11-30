@@ -1,5 +1,5 @@
 /*
- * Copyright 2023 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -74,6 +74,8 @@ class AppConfig @Inject()(val config: Configuration, servicesConfig: ServicesCon
   lazy val signOutUrlUnauthorised: String = config.get[String]("signOut.url") + signInContinueUrl
 
   lazy val feedbackUrl: String = config.get[String]("urls.feedback")
+
+  lazy val userResearchBannerUrl: String = config.get[String]("urls.userResearchBannerUrl")
 
   lazy val signOutUrl: String = config.get[String]("signOut.url") + feedbackUrl
 

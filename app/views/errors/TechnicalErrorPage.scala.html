@@ -1,5 +1,5 @@
 @*
- * Copyright 2023 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -14,11 +14,13 @@
  * limitations under the License.
  *@
 
+@import utils.UrBannerUtil
+
 @this(layout: Layout, link: components.link)
 
 @()(implicit request: Request[_], messages: Messages, appConfig: AppConfig)
 
-@layout(pageTitle = messages("incompleteSessionData.headingAndTitle"), backLinkEnabled = false, isAuthorised = false, showSignOut = false) {
+@layout(pageTitle = messages("incompleteSessionData.headingAndTitle"), backLinkEnabled = false, isAuthorised = false, showSignOut = false, urBanner = Some(UrBannerUtil.getUrBanner(hideCloseButton = false))) {
     <h1 class="govuk-heading-l" id="page-heading">@messages("incompleteSessionData.headingAndTitle")</h1>
     <p class="govuk-body">@messages("incompleteSessionData.p1")</p>
     <p class="govuk-body">

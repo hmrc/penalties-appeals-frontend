@@ -1,5 +1,5 @@
 /*
- * Copyright 2023 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -26,7 +26,8 @@ object FeatureSwitch {
     NonJSRouting,
     ShowDigitalCommsMessage,
     ShowReasonableExcuseHintText,
-    ShowWebChatLink
+    ShowWebChatLink,
+    ShowUserResearchBanner
   )
 }
 
@@ -44,4 +45,8 @@ case object ShowReasonableExcuseHintText extends FeatureSwitch {
 
 case object ShowWebChatLink extends FeatureSwitch {
   override val name: String = s"${FeatureSwitch.prefix}.show-web-chat-link"
+}
+
+case object ShowUserResearchBanner extends FeatureSwitch {
+  override val name: String = s"${FeatureSwitch.prefix}.show-user-research-banner"
 }
